@@ -1,2 +1,2 @@
 You are working on verifying and managing artifacts for a Library Management System (LMVS) using
-Git, GitHub, and CZT (Z Notation).
+Git, GitHub, and CZT (Z Notation)."Requirement analysis completed for authentication module" 

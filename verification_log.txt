@@ -1,2 +1,3 @@
 Library Management Verification System (LMVS)
-Initial verification activities started.
+Initial verification activities started.is completed for authentication module
+Requirement analysis completed for authentication module 
